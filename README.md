@@ -1,14 +1,6 @@
-<div align="center">
-
 # PartyCam
 
-**A tiny webcam-powered party trick.**
-
-[Open the live demo](https://sridharmalladi.github.io/partycam/)
-
-</div>
-
-Pinch a slice of pizza, blow out birthday candles, or light a pixel-art cigarette using your face and hands. MediaPipe runs in your browser; camera video stays on your device.
+A small browser party trick that uses your webcam for an on-screen effect. [Try it here](https://sridharmalladi.github.io/partycam/) or run the Vite app locally.
 
 ## Play
 
